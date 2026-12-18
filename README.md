@@ -2,11 +2,12 @@
 
 ### Unity Game Developer
 
-I make games in Unity and C#, creating my own art assets in Blender and GIMP. I built my first released game over the course of a year alongside a full-time job, and I'm always looking for the next thing to learn and ship.
+I'm and indie game developer that specializes in Unity & C#. But although Unity is my go-to, I am always looking for a new challenge to widen my range of skills. My current main project is an unannounced horror game, hoping to release in 2027!
 
 ---
 
 ## 🎮 Featured Game
+
 
 <a href="https://awesomemapleleaf.itch.io/saloon-slayer">
   <img src="https://img.itch.zone/aW1nLzIzNTUyNDExLnBuZw==/original/Hn9HCG.png" alt="Saloon Slayer" width="600">
@@ -51,7 +52,7 @@ A round-based, wild-west zombie shooter. Blast your way through endless waves of
 
 ## 🧰 Beyond Games
 
-- **OBS overlay for a charity event (Super Seeker Showdown):** built with ASP.NET & SignalR.
+- **OBS overlay for a charity event (Super Seeker Showdown):** built with ASP.NET, EF Core, SQLite & SignalR.
 - **Personal web project:** ASP.NET site backed by a SQLite database through EF Core.
 - **Data tooling at work:** Power Query, Access databases with extensive SQL queries, and VBA macros.
 - **C++ and ESP32:** learning the fundamentals, including a console project that handles validated sensor input and stats.
