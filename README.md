@@ -1,12 +1,3 @@
-# Hi, I'm AwesomeMapleLeaf 👋
-
-### Unity Game Developer
-
-I'm and indie game developer that specializes in Unity & C#. But although Unity is my go-to, I am always looking for a new challenge to widen my range of skills. My current main project is an unannounced horror game, hoping to release in 2027!
-
----
-
-## 🎮 Featured Game
 
 
 <a href="https://awesomemapleleaf.itch.io/saloon-slayer">
